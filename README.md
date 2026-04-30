@@ -27,4 +27,4 @@ pytest tests/ -v --headed --slowmo 1000
 ```
 
 ## Catatan
-Test ini dijalankan dengan `--slowmo 1000` karena server Odoo Msaggio memerlukan waktu loading yang lebih lama untuk query data inventory.
+Test ini dijalankan dengan `--slowmo 1000` karena server Odoo Maggio memerlukan waktu loading yang lebih lama untuk query data inventory.
